@@ -3959,6 +3959,19 @@
       // =========================================================================
       // 13. KUIS PERTEMUAN (1 - 40)
       // =========================================================================
+     function getQuizQuestionsForMeeting(meetingId) {
+  const editKey = `quiz_xii_p${meetingId}`;
+  if (cachedEdits[editKey]) {
+    try {
+      const parsed = JSON.parse(cachedEdits[editKey]);
+      if (Array.isArray(parsed) && parsed.length > 0) {
+        return parsed;
+      }
+    } catch (e) {}
+  }
+  return JSON.parse(JSON.stringify(EXPLICIT_QUIZZES_X[String(meetingId)] || []));
+}
+      
       function startNewQuizSession() {
         const mId = state.meetingId;
         quizState.meetingId = mId;
@@ -4829,6 +4842,7 @@ fetch(scriptUrl, {
         syncSemesterSelectors();
         syncPerangkatSelectors();
         syncQuizSelectors();
+        renderQuizWorkspace();
         populateSumatifPackageSelect();
         populateTugasMeetingSelect();
         applyHomeSavedTexts();
