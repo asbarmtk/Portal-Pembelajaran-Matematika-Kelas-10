@@ -3135,6 +3135,21 @@
         box._t = setTimeout(() => { box.classList.add("hidden"); box.classList.remove("flex"); }, 3200);
       }
 
+function latexToPlainText(str) {
+  return String(str)
+    .replace(/\$/g, "")
+    .replace(/\\frac\{([^}]+)\}\{([^}]+)\}/g, "$1/$2")
+    .replace(/\\sqrt\{([^}]+)\}/g, "√($1)")
+    .replace(/\\pi/g, "π")
+    .replace(/\\iff/g, "⇔")
+    .replace(/\\infty/g, "∞")
+    .replace(/\\cdot/g, "·")
+    .replace(/\\sin/g, "sin")
+    .replace(/\\cos/g, "cos")
+    .replace(/\\tan/g, "tan")
+    .replace(/\\log_(\w+)/g, "log$1");
+}
+      
       function renderMathSafely(rootEl = document.body) {
         if (typeof renderMathInElement === "function" && rootEl) {
           try {
@@ -3893,7 +3908,7 @@
                 <div class="sm:col-span-6">
                   <select ${submitted ? "disabled" : ""} onchange="window.recordAnswer('${prefix}', ${idx}, 'matching', { pIdx: ${pIdx}, val: this.value })" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-xs font-bold">
                     <option value="">-- Pilih Pasangan --</option>
-                    ${opts.map((o, oi) => `<option value="${oi}" ${selected === String(oi) ? "selected" : ""}>${o.replace(/\$/g, "")}</option>`).join("")}
+                    ${opts.map((o, oi) => `<option value="${oi}" ${selected === String(oi) ? "selected" : ""}>${latexToPlainText(o)}</option>`).join("")}
                   </select>
                   ${submitted ? `<p class="text-[11px] mt-1 font-bold text-emerald-700">Kunci: ${p.right}</p>` : ""}
                 </div>
