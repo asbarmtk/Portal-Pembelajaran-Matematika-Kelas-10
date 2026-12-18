@@ -1455,11 +1455,14 @@
       // =========================================================================
       // 3. BANK SOAL KUIS (40 PERTEMUAN - MULTI TIPE TKA)
       // =========================================================================
-      const EXPLICIT_QUIZZES_X = {
+     const EXPLICIT_QUIZZES_X = {
+        // =====================================================================
+        // BAB 1: EKSPONEN, AKAR, DAN LOGARITMA (PERTEMUAN 1 - 10)
+        // =====================================================================
         1: [
           {
             type: "pg",
-            stem: "Hasil sederhana dari bentuk eksponen $\\frac{2^6 \\cdot 2^2}{2^5}$ adalah...",
+            stem: "Bentuk sederhana dari $\\frac{2^6 \\cdot 2^2}{2^5}$ adalah...",
             options: ["$8$", "$4$", "$16$", "$32$", "$2$"],
             answer: 0,
             explanation: "$2^{6+2-5} = 2^3 = 8$."
@@ -1477,7 +1480,7 @@
           },
           {
             type: "mcma",
-            stem: "Pilih SEMUA pernyataan yang bernilai BENAR!",
+            stem: "Pilih SEMUA pernyataan eksponen yang bernilai BENAR!",
             options: ["$2^{-3} = \\frac{1}{8}$", "$5^0 = 1$", "$3^2 \\cdot 3^2 = 81$", "$2^3 + 2^2 = 2^5$"],
             answers: [0, 1, 2],
             explanation: "$2^3 + 2^2 = 8 + 4 = 12 \\neq 32$."
@@ -1491,6 +1494,791 @@
               { left: "$7^0$", right: "$1$" }
             ],
             explanation: "$2^4=16$; $3^{-2}=1/9$; $7^0=1$."
+          }
+        ],
+        2: [
+          {
+            type: "pg",
+            stem: "Nilai dari $27^{2/3} + 32^{2/5} - 16^{1/4}$ adalah...",
+            options: ["$11$", "$9$", "$13$", "$15$", "$7$"],
+            answer: 0,
+            explanation: "$3^2 + 2^2 - 2^1 = 9 + 4 - 2 = 11$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran konversi pangkat pecahan ke bentuk akar berikut!",
+            statements: [
+              "$a^{1/2} = \\sqrt{a}$ untuk $a \\ge 0$.",
+              "$a^{2/3} = \\sqrt[3]{a^2}$.",
+              "$8^{1/3} = 4$."
+            ],
+            answers: [true, true, false],
+            explanation: "$8^{1/3} = \\sqrt[3]{8} = 2$, bukan $4$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA bentuk pangkat pecahan yang bernilai $4$!",
+            options: ["$16^{1/2}$", "$64^{1/3}$", "$8^{2/3}$", "$32^{1/5}$"],
+            answers: [0, 1, 2],
+            explanation: "$32^{1/5} = 2 \\neq 4$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan pangkat pecahan dengan nilainya!",
+            pairs: [
+              { left: "$16^{3/4}$", right: "$8$" },
+              { left: "$25^{1/2}$", right: "$5$" },
+              { left: "$81^{1/4}$", right: "$3$" }
+            ],
+            explanation: "$16^{3/4}=2^3=8$; $25^{1/2}=5$; $81^{1/4}=3$."
+          }
+        ],
+        3: [
+          {
+            type: "pg",
+            stem: "Hasil sederhana dari $3\\sqrt{12} + 2\\sqrt{27} - \\sqrt{48}$ adalah...",
+            options: ["$8\\sqrt{3}$", "$12\\sqrt{3}$", "$6\\sqrt{3}$", "$10\\sqrt{3}$", "$4\\sqrt{3}$"],
+            answer: 0,
+            explanation: "$6\\sqrt{3} + 6\\sqrt{3} - 4\\sqrt{3} = 8\\sqrt{3}$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran operasi aljabar bentuk akar berikut!",
+            statements: [
+              "$\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{ab}$ untuk $a,b \\ge 0$.",
+              "$(\\sqrt{5}+\\sqrt{3})(\\sqrt{5}-\\sqrt{3}) = 2$.",
+              "$\\sqrt{9} + \\sqrt{16} = \\sqrt{25}$."
+            ],
+            answers: [true, true, false],
+            explanation: "$\\sqrt{9}+\\sqrt{16} = 3+4 = 7 \\neq 5$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA penyederhanaan bentuk akar yang BENAR!",
+            options: ["$\\sqrt{18} = 3\\sqrt{2}$", "$\\sqrt{50} = 5\\sqrt{2}$", "$\\sqrt{75} = 5\\sqrt{3}$", "$\\sqrt{12} = 4\\sqrt{3}$"],
+            answers: [0, 1, 2],
+            explanation: "$\\sqrt{12} = 2\\sqrt{3}$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan operasi akar dengan hasilnya!",
+            pairs: [
+              { left: "$\\sqrt{2} \\cdot \\sqrt{8}$", right: "$4$" },
+              { left: "$5\\sqrt{3} - 2\\sqrt{3}$", right: "$3\\sqrt{3}$" },
+              { left: "$\\sqrt{32} + \\sqrt{2}$", right: "$5\\sqrt{2}$" }
+            ],
+            explanation: "Operasi penjumlahan, pengurangan, dan perkalian akar."
+          }
+        ],
+        4: [
+          {
+            type: "pg",
+            stem: "Bentuk rasional dari $\\frac{8}{3 - \\sqrt{5}}$ adalah...",
+            options: ["$6 + 2\\sqrt{5}$", "$6 - 2\\sqrt{5}$", "$3 + \\sqrt{5}$", "$2(3 - \\sqrt{5})$", "$8(3 + \\sqrt{5})$"],
+            answer: 0,
+            explanation: "$\\frac{8(3+\\sqrt{5})}{9-5} = \\frac{8(3+\\sqrt{5})}{4} = 6+2\\sqrt{5}$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran hasil merasionalkan penyebut berikut!",
+            statements: [
+              "$\\frac{6}{\\sqrt{3}} = 2\\sqrt{3}$.",
+              "Sekawan dari $2 + \\sqrt{3}$ adalah $2 - \\sqrt{3}$.",
+              "$\\frac{1}{\\sqrt{2}} = \\sqrt{2}$."
+            ],
+            answers: [true, true, false],
+            explanation: "$\\frac{1}{\\sqrt{2}} = \\frac{1}{2}\\sqrt{2}$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA pecahan yang sudah dirasionalkan dengan BENAR!",
+            options: ["$\\frac{4}{\\sqrt{2}} = 2\\sqrt{2}$", "$\\frac{10}{\\sqrt{5}} = 2\\sqrt{5}$", "$\\frac{2}{\\sqrt{3}-1} = \\sqrt{3}+1$", "$\\frac{5}{\\sqrt{5}} = 5\\sqrt{5}$"],
+            answers: [0, 1, 2],
+            explanation: "$\\frac{5}{\\sqrt{5}} = \\sqrt{5}$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan pecahan dengan bentuk rasionalnya!",
+            pairs: [
+              { left: "$\\frac{9}{\\sqrt{3}}$", right: "$3\\sqrt{3}$" },
+              { left: "$\\frac{6}{\\sqrt{6}}$", right: "$\\sqrt{6}$" },
+              { left: "$\\frac{4}{\\sqrt{5}-1}$", right: "$\\sqrt{5}+1$" }
+            ],
+            explanation: "Kalikan pembilang dan penyebut dengan sekawan penyebut."
+          }
+        ],
+        5: [
+          {
+            type: "pg",
+            stem: "Nilai $x$ yang memenuhi persamaan eksponensial $9^{x - 1} = 27^{x - 2}$ adalah...",
+            options: ["$4$", "$3$", "$2$", "$5$", "$1$"],
+            answer: 0,
+            explanation: "$3^{2x-2} = 3^{3x-6} \\Rightarrow 2x-2 = 3x-6 \\Rightarrow x = 4$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran penyelesaian persamaan eksponensial berikut!",
+            statements: [
+              "Jika $2^x = 16$, maka $x = 4$.",
+              "Jika $3^{x+1} = 27$, maka $x = 2$.",
+              "Jika $5^{x-2} = 1$, maka $x = 1$."
+            ],
+            answers: [true, true, false],
+            explanation: "$5^{x-2} = 5^0 \\Rightarrow x-2 = 0 \\Rightarrow x = 2$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA persamaan eksponensial yang memiliki penyelesaian $x = 3$!",
+            options: ["$2^x = 8$", "$3^{x-1} = 9$", "$5^x = 125$", "$4^x = 16$"],
+            answers: [0, 1, 2],
+            explanation: "$4^3 = 64 \\neq 16$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan persamaan eksponensial dengan nilai $x$!",
+            pairs: [
+              { left: "$2^{x+1} = 32$", right: "$x = 4$" },
+              { left: "$4^x = 64$", right: "$x = 3$" },
+              { left: "$7^{x-2} = 1$", right: "$x = 2$" }
+            ],
+            explanation: "Samakan basis lalu samakan pangkat."
+          }
+        ],
+        6: [
+          {
+            type: "pg",
+            stem: "Grafik fungsi eksponensial $f(x) = 3 \\cdot 2^x$ memotong sumbu-$Y$ di titik...",
+            options: ["$(0, 3)$", "$(0, 1)$", "$(0, 2)$", "$(3, 0)$", "$(0, 6)$"],
+            answer: 0,
+            explanation: "Saat $x=0$, $f(0) = 3 \\cdot 2^0 = 3$, jadi titik potongnya $(0,3)$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran sifat grafik fungsi eksponensial $f(x) = a^x$!",
+            statements: [
+              "Untuk $a > 1$, fungsi monoton naik.",
+              "Untuk $0 < a < 1$, fungsi monoton turun.",
+              "Grafik $f(x) = 2^x$ memotong sumbu-$X$ di $(1, 0)$."
+            ],
+            answers: [true, true, false],
+            explanation: "Sumbu-$X$ ($y=0$) adalah asimtot datar sehingga tidak pernah dipotong."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA fungsi eksponensial yang merupakan fungsi PELURUHAN (monoton turun)!",
+            options: ["$f(x) = (\\frac{1}{2})^x$", "$f(x) = (0,5)^x$", "$f(x) = (\\frac{2}{3})^x$", "$f(x) = 3^x$"],
+            answers: [0, 1, 2],
+            explanation: "Fungsi turun terjadi saat basis $0 < a < 1$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan fungsi dengan nilai $f(2)$!",
+            pairs: [
+              { left: "$f(x) = 3^x$", right: "$9$" },
+              { left: "$f(x) = (\\frac{1}{2})^x$", right: "$\\frac{1}{4}$" },
+              { left: "$f(x) = 2 \\cdot 5^x$", right: "$50$" }
+            ],
+            explanation: "Substitusi $x = 2$ ke masing-masing fungsi."
+          }
+        ],
+        7: [
+          {
+            type: "pg",
+            stem: "Nilai dari $\\log_3 \\frac{1}{27} + \\log_2 32 - \\log_5 1$ adalah...",
+            options: ["$2$", "$-2$", "$8$", "$3$", "$5$"],
+            answer: 0,
+            explanation: "$-3 + 5 - 0 = 2$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran definisi logaritma $\\log_a b = c \\iff a^c = b$!",
+            statements: [
+              "$\\log_2 8 = 3$ karena $2^3 = 8$.",
+              "$\\log_5 1 = 0$ karena $5^0 = 1$.",
+              "Basis logaritma boleh bernilai $1$."
+            ],
+            answers: [true, true, false],
+            explanation: "Syarat basis logaritma adalah $a > 0$ dan $a \\neq 1$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA nilai logaritma yang bernilai $2$!",
+            options: ["$\\log_3 9$", "$\\log_5 25$", "$\\log_{10} 100$", "$\\log_2 8$"],
+            answers: [0, 1, 2],
+            explanation: "$\\log_2 8 = 3 \\neq 2$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan bentuk logaritma dengan nilainya!",
+            pairs: [
+              { left: "$\\log_2 16$", right: "$4$" },
+              { left: "$\\log_4 64$", right: "$3$" },
+              { left: "$\\log_7 7$", right: "$1$" }
+            ],
+            explanation: "Gunakan definisi $a^c = b \\iff \\log_a b = c$."
+          }
+        ],
+        8: [
+          {
+            type: "pg",
+            stem: "Nilai dari $\\log_6 4 + \\log_6 9 + \\log_2 5 \\cdot \\log_5 8$ adalah...",
+            options: ["$5$", "$4$", "$6$", "$3$", "$7$"],
+            answer: 0,
+            explanation: "$\\log_6(36) + \\log_2 8 = 2 + 3 = 5$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran sifat-sifat logaritma berikut!",
+            statements: [
+              "$\\log_a(bc) = \\log_a b + \\log_a c$.",
+              "$\\log_a(b^n) = n \\log_a b$.",
+              "$\\log_a(b + c) = \\log_a b \\cdot \\log_a c$."
+            ],
+            answers: [true, true, false],
+            explanation: "Penjumlahan di dalam numerus tidak bisa dipecah menjadi perkalian logaritma."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA penyederhanaan logaritma yang BENAR!",
+            options: ["$\\log_2 12 - \\log_2 3 = 2$", "$\\log_3 2 \\cdot \\log_2 9 = 2$", "$\\log_5 5^4 = 4$", "$\\log_2 4 + \\log_2 4 = 2$"],
+            answers: [0, 1, 2],
+            explanation: "$\\log_2 4 + \\log_2 4 = 2 + 2 = 4$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan operasi logaritma dengan hasilnya!",
+            pairs: [
+              { left: "$\\log_2 20 - \\log_2 5$", right: "$2$" },
+              { left: "$\\log_3 5 \\cdot \\log_5 27$", right: "$3$" },
+              { left: "$\\log_{10} 2 + \\log_{10} 5$", right: "$1$" }
+            ],
+            explanation: "Gunakan sifat penjumlahan, pengurangan, dan berantai."
+          }
+        ],
+        9: [
+          {
+            type: "pg",
+            stem: "Penyelesaian persamaan logaritma $\\log_3(2x + 1) = \\log_3(x + 5)$ adalah...",
+            options: ["$x = 4$", "$x = 3$", "$x = 5$", "$x = 6$", "$x = 2$"],
+            answer: 0,
+            explanation: "$2x + 1 = x + 5 \\Rightarrow x = 4$ (numerus $9 > 0$, memenuhi)."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran penyelesaian persamaan logaritma berikut!",
+            statements: [
+              "Syarat numerus $f(x)$ pada $\\log_a f(x)$ adalah $f(x) > 0$.",
+              "Jika $\\log_2(x-3) = 3$, maka $x = 11$.",
+              "Nilai $x = -2$ memenuhi persamaan $\\log_5 x = 1$."
+            ],
+            answers: [true, true, false],
+            explanation: "Numerus tidak boleh negatif, sehingga $x = -2$ tidak memenuhi."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA nilai $x$ yang membuat $\\log_2(x - 1)$ terdefinisi!",
+            options: ["$x = 2$", "$x = 5$", "$x = 10$", "$x = 0$"],
+            answers: [0, 1, 2],
+            explanation: "Syarat numerus $x - 1 > 0 \\Rightarrow x > 1$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan persamaan logaritma dengan solusinya!",
+            pairs: [
+              { left: "$\\log_2 x = 4$", right: "$x = 16$" },
+              { left: "$\\log_3(x+1) = 2$", right: "$x = 8$" },
+              { left: "$\\log_5(2x) = 1$", right: "$x = 2,5$" }
+            ],
+            explanation: "Ubah ke bentuk eksponen dan cek syarat numerus."
+          }
+        ],
+        10: [
+          {
+            type: "pg",
+            stem: "Jumlah bakteri mula-mula 100 dan membelah dua setiap jam. Jumlah bakteri setelah 4 jam adalah...",
+            options: ["$1.600$", "$800$", "$1.200$", "$400$", "$3.200$"],
+            answer: 0,
+            explanation: "$P_4 = 100 \\cdot 2^4 = 100 \\cdot 16 = 1.600$ bakteri."
+          },
+          {
+            type: "pgk",
+            stem: "Perhatikan model pertumbuhan $P_t = P_0(1+r)^t$ dan peluruhan $P_t = P_0(1-r)^t$!",
+            statements: [
+              "$P_0$ menyatakan jumlah awal pada saat $t = 0$.",
+              "Peluruhan zat radioaktif menggunakan faktor $(1 - r)^t$.",
+              "Bunga majemuk termasuk contoh peluruhan."
+            ],
+            answers: [true, true, false],
+            explanation: "Bunga majemuk adalah contoh pertumbuhan eksponensial."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA fenomena yang mengikuti model PERTUMBUHAN eksponensial!",
+            options: ["Pembelahan bakteri", "Bunga majemuk tabungan", "Pertambahan penduduk tetap per persen", "Penyusutan nilai kendaraan"],
+            answers: [0, 1, 2],
+            explanation: "Penyusutan nilai kendaraan adalah peluruhan."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan kasus dengan sisa/hasil akhirnya!",
+            pairs: [
+              { left: "80 g meluruh ½ tiap hari (3 hari)", right: "10 g" },
+              { left: "50 sel membelah 2 tiap jam (2 jam)", right: "200 sel" },
+              { left: "Modal 1 juta naik 10% (1 tahun)", right: "1,1 juta" }
+            ],
+            explanation: "Aplikasi pertumbuhan dan peluruhan eksponensial."
+          }
+        ],
+
+        // =====================================================================
+        // BAB 2: POLA BILANGAN, BARISAN & DERET (PERTEMUAN 11 - 20)
+        // =====================================================================
+        11: [
+          {
+            type: "pg",
+            stem: "Suku ke-10 dari pola bilangan segitiga $1, 3, 6, 10, \\dots$ adalah...",
+            options: ["$55$", "$45$", "$65$", "$50$", "$100$"],
+            answer: 0,
+            explanation: "$U_{10} = \\frac{10(10+1)}{2} = 55$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran pola-pola bilangan berikut!",
+            statements: [
+              "Rumus suku ke-$n$ pola persegi adalah $U_n = n^2$.",
+              "Pada pola Fibonacci $1, 1, 2, 3, 5, 8, \\dots$, suku berikutnya adalah $13$.",
+              "Suku ke-5 pola bilangan ganjil adalah $11$."
+            ],
+            answers: [true, true, false],
+            explanation: "$U_5 = 2(5)-1 = 9$, bukan $11$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA suku yang termasuk pola bilangan PERSEGI!",
+            options: ["$16$", "$25$", "$36$", "$20$"],
+            answers: [0, 1, 2],
+            explanation: "$20$ bukan bilangan kuadrat sempurna."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan jenis pola dengan rumus suku ke-$n$!",
+            pairs: [
+              { left: "Bilangan Genap", right: "$2n$" },
+              { left: "Bilangan Ganjil", right: "$2n - 1$" },
+              { left: "Bilangan Persegi", right: "$n^2$" }
+            ],
+            explanation: "Rumus dasar pola bilangan."
+          }
+        ],
+        12: [
+          {
+            type: "pg",
+            stem: "Diketahui barisan aritmetika $4, 7, 10, 13, \\dots$. Suku ke-20 barisan tersebut adalah...",
+            options: ["$61$", "$64$", "$58$", "$60$", "$57$"],
+            answer: 0,
+            explanation: "$a=4, b=3$. $U_{20} = 4 + 19(3) = 61$."
+          },
+          {
+            type: "pgk",
+            stem: "Perhatikan barisan aritmetika $10, 15, 20, 25, \\dots$!",
+            statements: [
+              "Suku pertama $a = 10$.",
+              "Beda barisan $b = 5$.",
+              "Suku ke-6 adalah $30$."
+            ],
+            answers: [true, true, false],
+            explanation: "$U_6 = 10 + 5(5) = 35$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA barisan yang merupakan Barisan Aritmetika!",
+            options: ["$2, 5, 8, 11$", "$20, 16, 12, 8$", "$7, 7, 7, 7$", "$2, 4, 8, 16$"],
+            answers: [0, 1, 2],
+            explanation: "$2, 4, 8, 16$ adalah barisan geometri ($r=2$)."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan barisan aritmetika dengan nilai bedanya ($b$)!",
+            pairs: [
+              { left: "$3, 7, 11, \\dots$", right: "$b = 4$" },
+              { left: "$15, 12, 9, \\dots$", right: "$b = -3$" },
+              { left: "$5, 5, 5, \\dots$", right: "$b = 0$" }
+            ],
+            explanation: "Beda $b = U_n - U_{n-1}$."
+          }
+        ],
+        13: [
+          {
+            type: "pg",
+            stem: "Jumlah 10 suku pertama dari deret aritmetika $2 + 5 + 8 + \\dots$ adalah...",
+            options: ["$155$", "$150$", "$160$", "$145$", "$165$"],
+            answer: 0,
+            explanation: "$S_{10} = \\frac{10}{2}(2(2) + 9(3)) = 5(31) = 155$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran rumus dan hasil deret aritmetika berikut!",
+            statements: [
+              "$S_n = \\frac{n}{2}(a + U_n)$.",
+              "Jumlah bilangan asli dari $1$ sampai $10$ adalah $55$.",
+              "Jika $a=2, U_4=8$, maka $S_4 = 16$."
+            ],
+            answers: [true, true, false],
+            explanation: "$S_4 = \\frac{4}{2}(2+8) = 20$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA rumus yang benar untuk deret aritmetika!",
+            options: ["$S_n = \\frac{n}{2}(a + U_n)$", "$S_n = \\frac{n}{2}(2a + (n-1)b)$", "$U_n = S_n - S_{n-1}$", "$S_n = a \\cdot r^{n-1}$"],
+            answers: [0, 1, 2],
+            explanation: "$a \\cdot r^{n-1}$ adalah rumus suku ke-$n$ geometri."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan deret aritmetika dengan jumlahnya!",
+            pairs: [
+              { left: "$1 + 2 + 3 + 4 + 5$", right: "$15$" },
+              { left: "$2 + 4 + 6 + 8$", right: "$20$" },
+              { left: "$1 + 3 + 5 + 7$", right: "$16$" }
+            ],
+            explanation: "Hitung jumlah seluruh suku."
+          }
+        ],
+        14: [
+          {
+            type: "pg",
+            stem: "Diketahui barisan geometri $3, 6, 12, 24, \\dots$. Suku ke-6 barisan tersebut adalah...",
+            options: ["$96$", "$48$", "$192$", "$72$", "$64$"],
+            answer: 0,
+            explanation: "$a=3, r=2$. $U_6 = 3 \\cdot 2^5 = 96$."
+          },
+          {
+            type: "pgk",
+            stem: "Perhatikan barisan geometri $2, 6, 18, 54, \\dots$!",
+            statements: [
+              "Rasio barisan adalah $r = 3$.",
+              "Rumus suku ke-$n$ adalah $U_n = a \\cdot r^{n-1}$.",
+              "Suku ke-5 adalah $108$."
+            ],
+            answers: [true, true, false],
+            explanation: "$U_5 = 54 \\times 3 = 162$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA barisan yang merupakan Barisan Geometri!",
+            options: ["$2, 4, 8, 16$", "$81, 27, 9, 3$", "$5, -10, 20, -40$", "$3, 6, 9, 12$"],
+            answers: [0, 1, 2],
+            explanation: "$3, 6, 9, 12$ adalah barisan aritmetika ($b=3$)."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan barisan geometri dengan rasionya ($r$)!",
+            pairs: [
+              { left: "$4, 8, 16, \\dots$", right: "$r = 2$" },
+              { left: "$16, 8, 4, \\dots$", right: "$r = \\frac{1}{2}$" },
+              { left: "$1, -3, 9, \\dots$", right: "$r = -3$" }
+            ],
+            explanation: "Rasio $r = U_n / U_{n-1}$."
+          }
+        ],
+        15: [
+          {
+            type: "pg",
+            stem: "Jumlah 5 suku pertama deret geometri $2 + 4 + 8 + \\dots$ adalah...",
+            options: ["$62$", "$64$", "$32$", "$30$", "$60$"],
+            answer: 0,
+            explanation: "$S_5 = \\frac{2(2^5 - 1)}{2 - 1} = 2(31) = 62$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran rumus dan nilai deret geometri berikut!",
+            statements: [
+              "Untuk $r > 1$, $S_n = \\frac{a(r^n - 1)}{r - 1}$.",
+              "Untuk $r < 1$, $S_n = \\frac{a(1 - r^n)}{1 - r}$.",
+              "Jumlah 3 suku pertama $1 + 3 + 9 + \\dots$ adalah $12$."
+            ],
+            answers: [true, true, false],
+            explanation: "$1 + 3 + 9 = 13$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA pernyataan yang BENAR mengenai $16 + 8 + 4 + 2$!",
+            options: ["$a = 16$", "$r = \\frac{1}{2}$", "$S_4 = 30$", "$S_4 = 32$"],
+            answers: [0, 1, 2],
+            explanation: "$16+8+4+2 = 30$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan deret geometri dengan jumlahnya!",
+            pairs: [
+              { left: "$1 + 2 + 4 + 8$", right: "$15$" },
+              { left: "$3 + 6 + 12$", right: "$21$" },
+              { left: "$2 + 6 + 18$", right: "$26$" }
+            ],
+            explanation: "Jumlah suku-suku deret geometri."
+          }
+        ],
+        16: [
+          {
+            type: "pg",
+            stem: "Sebuah bola dijatuhkan dari ketinggian 8 m dan memantul $\\frac{3}{4}$ kali tinggi sebelumnya. Total lintasan bola hingga berhenti adalah...",
+            options: ["$56$ m", "$48$ m", "$32$ m", "$24$ m", "$64$ m"],
+            answer: 0,
+            explanation: "$8 + 2\\left(\\frac{6}{1 - 3/4}\\right) = 8 + 2(24) = 56$ m."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran konsep deret geometri tak hingga!",
+            statements: [
+              "Deret konvergen jika $-1 < r < 1$.",
+              "Rumus jumlah tak hingga adalah $S_\\infty = \\frac{a}{1 - r}$.",
+              "Deret $1 + 2 + 4 + 8 + \\dots$ bersifat konvergen."
+            ],
+            answers: [true, true, false],
+            explanation: "$r = 2 > 1$, sehingga deret divergen."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA nilai rasio $r$ yang membuat deret geometri tak hingga KONVERGEN!",
+            options: ["$r = \\frac{1}{2}$", "$r = -\\frac{2}{3}$", "$r = 0,75$", "$r = 2$"],
+            answers: [0, 1, 2],
+            explanation: "Syarat konvergen $|r| < 1$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan deret tak hingga dengan nilai $S_\\infty$!",
+            pairs: [
+              { left: "$12 + 6 + 3 + \\dots$", right: "$24$" },
+              { left: "$10 + 5 + 2,5 + \\dots$", right: "$20$" },
+              { left: "$9 + 3 + 1 + \\dots$", right: "$13,5$" }
+            ],
+            explanation: "Gunakan $S_\\infty = \\frac{a}{1 - r}$."
+          }
+        ],
+        17: [
+          {
+            type: "pg",
+            stem: "Suku tengah dari barisan geometri $4, \\dots, 36$ (bernilai positif) adalah...",
+            options: ["$12$", "$20$", "$16$", "$18$", "$14$"],
+            answer: 0,
+            explanation: "$U_t = \\sqrt{4 \\times 36} = \\sqrt{144} = 12$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran konsep suku tengah & sisipan!",
+            statements: [
+              "Suku tengah aritmetika: $U_t = \\frac{a + U_n}{2}$.",
+              "Suku tengah geometri: $U_t = \\sqrt{a \\cdot U_n}$.",
+              "Jika disisipkan $k$ bilangan pada aritmetika, beda baru $b' = b(k+1)$."
+            ],
+            answers: [true, true, false],
+            explanation: "Beda baru adalah $b' = \\frac{b}{k+1}$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA pernyataan yang BENAR untuk barisan aritmetika $5, \\dots, 45$!",
+            options: ["Suku pertama $5$", "Suku terakhir $45$", "Suku tengah $25$", "Suku tengah $15$"],
+            answers: [0, 1, 2],
+            explanation: "$U_t = (5+45)/2 = 25$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan barisan dengan suku tengahnya!",
+            pairs: [
+              { left: "Aritmetika $2, \\dots, 18$", right: "$10$" },
+              { left: "Geometri $2, \\dots, 18$", right: "$6$" },
+              { left: "Aritmetika $10, \\dots, 30$", right: "$20$" }
+            ],
+            explanation: "Rata-rata aritmetika vs rata-rata geometrik."
+          }
+        ],
+        18: [
+          {
+            type: "pg",
+            stem: "Baris depan aula berisi 15 kursi, tiap baris belakang bertambah 3 kursi. Banyak kursi di baris ke-8 adalah...",
+            options: ["$36$", "$39$", "$33$", "$30$", "$42$"],
+            answer: 0,
+            explanation: "$U_8 = 15 + 7(3) = 36$ kursi."
+          },
+          {
+            type: "pgk",
+            stem: "Santri menabung Rp10.000 bulan ke-1, lalu bertambah Rp5.000 setiap bulan!",
+            statements: [
+              "Masalah ini dimodelkan dengan deret aritmetika.",
+              "Tabungan bulan ke-3 adalah Rp20.000.",
+              "Total tabungan 3 bulan pertama adalah Rp30.000."
+            ],
+            answers: [true, true, false],
+            explanation: "$10.000 + 15.000 + 20.000 = \\text{Rp}45.000$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA ciri soal kontekstual deret ARITMETIKA!",
+            options: ["Pertambahan tetap per bulan", "Selisih kursi antar baris konstan", "Kenaikan produksi tetap", "Berlipat dua setiap jam"],
+            answers: [0, 1, 2],
+            explanation: "Berlipat dua setiap jam adalah ciri deret geometri."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan variabel soal tabungan tetap dengan maknanya!",
+            pairs: [
+              { left: "$a$", right: "Tabungan bulan ke-1" },
+              { left: "$b$", right: "Kenaikan tetap tiap bulan" },
+              { left: "$S_n$", right: "Total tabungan $n$ bulan" }
+            ],
+            explanation: "Identifikasi variabel pada deret aritmetika."
+          }
+        ],
+        19: [
+          {
+            type: "pg",
+            stem: "Modal awal Rp1.000.000 berkembang dengan margin majemuk 10% per tahun. Nilai modal setelah 2 tahun adalah...",
+            options: ["Rp1.210.000", "Rp1.200.000", "Rp1.100.000", "Rp1.331.000", "Rp1.050.000"],
+            answer: 0,
+            explanation: "$M_2 = 1.000.000 \\times (1,1)^2 = \\text{Rp}1.210.000$."
+          },
+          {
+            type: "pgk",
+            stem: "Jumlah penonton video dakwah hari ke-1 adalah 50 orang dan berlipat dua setiap hari!",
+            statements: [
+              "Termasuk barisan geometri dengan $r = 2$.",
+              "Jumlah penonton hari ke-3 adalah 200 orang.",
+              "Jumlah penonton hari ke-4 adalah 300 orang."
+            ],
+            answers: [true, true, false],
+            explanation: "$U_4 = 50 \\cdot 2^3 = 400$ orang."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA contoh aplikasi deret GEOMETRI!",
+            options: ["Bunga majemuk", "Pembelahan sel", "Pertumbuhan penduduk berpersentase tetap", "Gaji naik Rp100.000 tetap tiap tahun"],
+            answers: [0, 1, 2],
+            explanation: "Kenaikan nominal tetap adalah deret aritmetika."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan kasus dengan jenis pertumbuhannya!",
+            pairs: [
+              { left: "Naik tetap Rp50.000/bulan", right: "Aritmetika" },
+              { left: "Naik 10%/tahun majemuk", right: "Geometri" },
+              { left: "Berlipat 3 tiap periode", right: "Geometri" }
+            ],
+            explanation: "Bedakan pertumbuhan linier dan eksponensial."
+          }
+        ],
+        20: [
+          {
+            type: "pg",
+            stem: "Nilai dari $\\log_2 16 + U_4$ dari barisan aritmetika $1, 3, 5, \\dots$ adalah...",
+            options: ["$11$", "$9$", "$13$", "$10$", "$12$"],
+            answer: 0,
+            explanation: "$\\log_2 16 = 4$ dan $U_4 = 7$, sehingga $4 + 7 = 11$."
+          },
+          {
+            type: "pgk",
+            stem: "Review Semester Ganjil: tentukan kebenaran pernyataan berikut!",
+            statements: [
+              "$2^3 \\cdot 2^2 = 32$.",
+              "Jika $S_\\infty = 20$ dan $a = 10$, maka $r = 0,5$.",
+              "$\\log_3 9 + \\sqrt{16} = 5$."
+            ],
+            answers: [true, true, false],
+            explanation: "$2 + 4 = 6 \\neq 5$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA persamaan Semester Ganjil yang bernilai BENAR!",
+            options: ["$a^0 = 1$", "$\\log_5 25 = 2$", "$U_3$ dari $2, 6, 18$ adalah $18$", "$S_3$ dari $1+2+4$ adalah $8$"],
+            answers: [0, 1, 2],
+            explanation: "$1+2+4 = 7 \\neq 8$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan topik Semester Ganjil dengan rumus utamanya!",
+            pairs: [
+              { left: "Logaritma", right: "$a^c = b \\iff \\log_a b = c$" },
+              { left: "Barisan Aritmetika", right: "$U_n = a + (n-1)b$" },
+              { left: "Deret Tak Hingga", right: "$S_\\infty = \\frac{a}{1-r}$" }
+            ],
+            explanation: "Rangkuman Bab 1 dan Bab 2 Kelas X."
+          }
+        ],
+
+        // =====================================================================
+        // BAB 3: TRIGONOMETRI (PERTEMUAN 21 - 30)
+        // =====================================================================
+        21: [
+          {
+            type: "pg",
+            stem: "Besar sudut $\\frac{5}{6}\\pi$ radian dalam satuan derajat adalah...",
+            options: ["$150^\\circ$", "$120^\\circ$", "$135^\\circ$", "$210^\\circ$", "$300^\\circ$"],
+            answer: 0,
+            explanation: "$\\frac{5}{6} \\times 180^\\circ = 150^\\circ$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran konversi derajat dan radian berikut!",
+            statements: [
+              "$180^\\circ = \\pi$ radian.",
+              "$360^\\circ = 2\\pi$ radian.",
+              "$90^\\circ = \\frac{\\pi}{3}$ radian."
+            ],
+            answers: [true, true, false],
+            explanation: "$90^\\circ = \\frac{\\pi}{2}$ radian."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA konversi sudut yang BENAR!",
+            options: ["$60^\\circ = \\frac{\\pi}{3}$ rad", "$45^\\circ = \\frac{\\pi}{4}$ rad", "$30^\\circ = \\frac{\\pi}{6}$ rad", "$180^\\circ = 2\\pi$ rad"],
+            answers: [0, 1, 2],
+            explanation: "$180^\\circ = \\pi$ rad."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan ukuran derajat dengan radiannya!",
+            pairs: [
+              { left: "$30^\\circ$", right: "$\\frac{\\pi}{6}$" },
+              { left: "$45^\\circ$", right: "$\\frac{\\pi}{4}$" },
+              { left: "$90^\\circ$", right: "$\\frac{\\pi}{2}$" }
+            ],
+            explanation: "Kalikan derajat dengan $\\frac{\\pi}{180^\\circ}$."
+          }
+        ],
+        22: [
+          {
+            type: "pg",
+            stem: "Jika $\\sin\\theta = \\frac{5}{13}$ untuk sudut lancip $\\theta$, maka nilai $\\tan\\theta$ adalah...",
+            options: ["$\\frac{5}{12}$", "$\\frac{12}{13}$", "$\\frac{12}{5}$", "$\\frac{13}{5}$", "$\\frac{5}{8}$"],
+            answer: 0,
+            explanation: "Sisi samping $= \\sqrt{13^2-5^2}=12$, sehingga $\\tan\\theta = \\frac{\\text{depan}}{\\text{samping}} = \\frac{5}{12}$."
+          },
+          {
+            type: "pgk",
+            stem: "Pada segitiga siku-siku dengan depan $=3$, samping $=4$, miring $=5$:",
+            statements: [
+              "$\\sin\\alpha = \\frac{3}{5}$.",
+              "$\\cos\\alpha = \\frac{4}{5}$.",
+              "$\\tan\\alpha = \\frac{4}{3}$."
+            ],
+            answers: [true, true, false],
+            explanation: "$\\tan\\alpha = \\frac{\\text{depan}}{\\text{samping}} = \\frac{3}{4}$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA perbandingan trigonometri sudut lancip yang BENAR!",
+            options: ["$\\sin\\alpha = \\text{de/mi}$", "$\\cos\\alpha = \\text{sa/mi}$", "$\\tan\\alpha = \\text{de/sa}$", "$\\sec\\alpha = \\text{de/mi}$"],
+            answers: [0, 1, 2],
+            explanation: "$\\sec\\alpha = \\text{mi/sa}$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan fungsi trigonometri dengan kebalikannya!",
+            pairs: [
+              { left: "$\\sin\\alpha$", right: "$\\frac{1}{\\csc\\alpha}$" },
+              { left: "$\\cos\\alpha$", right: "$\\frac{1}{\\sec\\alpha}$" },
+              { left: "$\\tan\\alpha$", right: "$\\frac{1}{\\cot\\alpha}$" }
+            ],
+            explanation: "Pasangan kebalikan rasio trigonometri."
           }
         ],
         23: [
@@ -1529,59 +2317,641 @@
             ],
             explanation: "Tabel nilai sudut istimewa Kuadran I."
           }
+        ],
+        24: [
+          {
+            type: "pg",
+            stem: "Nilai dari $\\cos 240^\\circ + \\tan 315^\\circ$ adalah...",
+            options: ["$-\\frac{3}{2}$", "$\\frac{3}{2}$", "$-\\frac{1}{2}$", "$\\frac{1}{2}$", "$-1$"],
+            answer: 0,
+            explanation: "$-\\frac{1}{2} + (-1) = -\\frac{3}{2}$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran aturan tanda ASTC di 4 kuadran!",
+            statements: [
+              "Di Kuadran II, hanya $\\sin$ dan $\\csc$ yang positif.",
+              "Di Kuadran III, $\\tan$ bernilai positif.",
+              "Di Kuadran IV, $\\sin$ bernilai positif."
+            ],
+            answers: [true, true, false],
+            explanation: "Di Kuadran IV, hanya $\\cos$ dan $\\sec$ yang positif."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA nilai sudut berelasi yang bernilai POSITIF!",
+            options: ["$\\sin 150^\\circ$", "$\\tan 225^\\circ$", "$\\cos 300^\\circ$", "$\\cos 120^\\circ$"],
+            answers: [0, 1, 2],
+            explanation: "$\\cos 120^\\circ = -\\frac{1}{2}$ (negatif)."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan sudut berelasi dengan nilainya!",
+            pairs: [
+              { left: "$\\sin 150^\\circ$", right: "$\\frac{1}{2}$" },
+              { left: "$\\tan 225^\\circ$", right: "$1$" },
+              { left: "$\\cos 180^\\circ$", right: "$-1$" }
+            ],
+            explanation: "Gunakan aturan sudut berelasi $180^\\circ \\pm \\alpha$."
+          }
+        ],
+        25: [
+          {
+            type: "pg",
+            stem: "Bentuk sederhana dari $\\frac{1 - \\sin^2\\alpha}{\\cos\\alpha}$ adalah...",
+            options: ["$\\cos\\alpha$", "$\\sin\\alpha$", "$\\tan\\alpha$", "$\\sec\\alpha$", "$1$"],
+            answer: 0,
+            explanation: "$\\frac{\\cos^2\\alpha}{\\cos\\alpha} = \\cos\\alpha$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran identitas trigonometri dasar berikut!",
+            statements: [
+              "$\\sin^2\\alpha + \\cos^2\\alpha = 1$.",
+              "$\\tan\\alpha = \\frac{\\sin\\alpha}{\\cos\\alpha}$.",
+              "$1 + \\tan^2\\alpha = \\sin^2\\alpha$."
+            ],
+            answers: [true, true, false],
+            explanation: "$1 + \\tan^2\\alpha = \\sec^2\\alpha$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA bentuk yang ekuivalen dengan $\\sin\\alpha$!",
+            options: ["$\\tan\\alpha \\cdot \\cos\\alpha$", "$\\frac{1}{\\csc\\alpha}$", "$\\frac{\\sin^2\\alpha}{\\sin\\alpha}$", "$\\frac{\\cos\\alpha}{\\tan\\alpha}$"],
+            answers: [0, 1, 2],
+            explanation: "$\\frac{\\cos\\alpha}{\\tan\\alpha} = \\frac{\\cos^2\\alpha}{\\sin\\alpha}$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan ekspresi identitas dengan bentuk sederhananya!",
+            pairs: [
+              { left: "$1 - \\cos^2\\alpha$", right: "$\\sin^2\\alpha$" },
+              { left: "$\\tan\\alpha \\cdot \\cos\\alpha$", right: "$\\sin\\alpha$" },
+              { left: "$\\sin\\alpha \\cdot \\csc\\alpha$", right: "$1$" }
+            ],
+            explanation: "Identitas Pythagoras dan identitas rasio."
+          }
+        ],
+        26: [
+          {
+            type: "pg",
+            stem: "Pada $\\triangle ABC$, diketahui $A = 30^\\circ$, $B = 45^\\circ$, dan sisi $a = 6$ cm. Panjang sisi $b$ adalah...",
+            options: ["$6\\sqrt{2}$ cm", "$3\\sqrt{2}$ cm", "$6\\sqrt{3}$ cm", "$12$ cm", "$6$ cm"],
+            answer: 0,
+            explanation: "$\\frac{6}{\\sin 30^\\circ} = \\frac{b}{\\sin 45^\\circ} \\Rightarrow b = 6\\sqrt{2}$ cm."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran konsep Aturan Sinus!",
+            statements: [
+              "$\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}$.",
+              "Aturan sinus berlaku untuk segitiga sembarang.",
+              "Aturan sinus hanya bisa dipakai pada segitiga siku-siku."
+            ],
+            answers: [true, true, false],
+            explanation: "Aturan sinus berlaku umum untuk semua segitiga."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA informasi yang memungkinkan penggunaan Aturan Sinus secara langsung!",
+            options: ["Diketahui $A, B, a$", "Diketahui $a, b, A$", "Diketahui $B, C, b$", "Diketahui hanya 3 sisi $a, b, c$"],
+            answers: [0, 1, 2],
+            explanation: "Jika hanya 3 sisi diketahui, gunakan aturan kosinus."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan perbandingan aturan sinus yang setara!",
+            pairs: [
+              { left: "$\\frac{a}{\\sin A}$", right: "$\\frac{b}{\\sin B}$" },
+              { left: "$b$", right: "$\\frac{a \\sin B}{\\sin A}$" },
+              { left: "$\\sin B$", right: "$\\frac{b \\sin A}{a}$" }
+            ],
+            explanation: "Manipulasi aljabar rumus aturan sinus."
+          }
+        ],
+        27: [
+          {
+            type: "pg",
+            stem: "Pada $\\triangle ABC$, diketahui $b = 4$, $c = 5$, dan sudut apit $A = 60^\\circ$. Panjang sisi $a$ adalah...",
+            options: ["$\\sqrt{21}$", "$\\sqrt{41}$", "$\\sqrt{61}$", "$3$", "$9$"],
+            answer: 0,
+            explanation: "$a^2 = 16 + 25 - 2(4)(5)(1/2) = 21 \\Rightarrow a = \\sqrt{21}$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran konsep Aturan Kosinus!",
+            statements: [
+              "$a^2 = b^2 + c^2 - 2bc\\cos A$.",
+              "Jika $A = 90^\\circ$, aturan kosinus berubah menjadi teorema Pythagoras.",
+              "Aturan kosinus tidak dapat digunakan untuk mencari besar sudut."
+            ],
+            answers: [true, true, false],
+            explanation: "Aturan kosinus dapat mencari sudut jika ketiga sisi diketahui (SSS)."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA kasus yang diselesaikan dengan Aturan Kosinus!",
+            options: ["Sisi-Sudut-Sisi (SAS)", "Sisi-Sisi-Sisi (SSS)", "Mencari sudut dari 3 sisi", "Sudut-Sudut-Sisi (AAS)"],
+            answers: [0, 1, 2],
+            explanation: "Kasus AAS lebih cepat diselesaikan dengan aturan sinus."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan kasus segitiga dengan rumus yang tepat!",
+            pairs: [
+              { left: "Diketahui $a, b, c$", right: "Aturan Kosinus" },
+              { left: "Diketahui $b, c, A$", right: "Aturan Kosinus" },
+              { left: "Diketahui $A, B, a$", right: "Aturan Sinus" }
+            ],
+            explanation: "Pemilihan strategi penyelesaian segitiga."
+          }
+        ],
+        28: [
+          {
+            type: "pg",
+            stem: "Luas segitiga yang memiliki sisi $a = 6$ cm, $b = 8$ cm, dan sudut apit $C = 30^\\circ$ adalah...",
+            options: ["$12\\text{ cm}^2$", "$24\\text{ cm}^2$", "$48\\text{ cm}^2$", "$16\\text{ cm}^2$", "$20\\text{ cm}^2$"],
+            answer: 0,
+            explanation: "$L = \\frac{1}{2}(6)(8)(\\frac{1}{2}) = 12\\text{ cm}^2$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran rumus luas segitiga trigonometri!",
+            statements: [
+              "$L = \\frac{1}{2} a b \\sin C$.",
+              "Luas segitiga sama sisi bersisi $6$ cm adalah $9\\sqrt{3}\\text{ cm}^2$.",
+              "Luas segitiga dengan $a=4, b=4, C=90^\\circ$ adalah $16$."
+            ],
+            answers: [true, true, false],
+            explanation: "$L = \\frac{1}{2}(4)(4)(1) = 8$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA rumus luas $\\triangle ABC$ yang BENAR!",
+            options: ["$\\frac{1}{2}ab\\sin C$", "$\\frac{1}{2}bc\\sin A$", "$\\frac{1}{2}ac\\sin B$", "$ab\\cos C$"],
+            answers: [0, 1, 2],
+            explanation: "Rumus luas menggunakan sinus sudut apit dan faktor $\\frac{1}{2}$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan ukuran segitiga dengan luasnya!",
+            pairs: [
+              { left: "$a=6, b=8, C=30^\\circ$", right: "$12$" },
+              { left: "$a=4, b=5, C=90^\\circ$", right: "$10$" },
+              { left: "$a=6, b=6, C=60^\\circ$", right: "$9\\sqrt{3}$" }
+            ],
+            explanation: "Substitusi ke $L = \\frac{1}{2}ab\\sin C$."
+          }
+        ],
+        29: [
+          {
+            type: "pg",
+            stem: "Seorang pengamat berjarak 20 m dari kaki menara melihat puncak menara dengan sudut elevasi $45^\\circ$. Tinggi menara di atas mata pengamat adalah...",
+            options: ["$20$ m", "$10$ m", "$20\\sqrt{2}$ m", "$20\\sqrt{3}$ m", "$40$ m"],
+            answer: 0,
+            explanation: "$t = 20 \\cdot \\tan 45^\\circ = 20(1) = 20$ m."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran konsep sudut elevasi dan sudut depresi!",
+            statements: [
+              "Sudut elevasi diukur ke atas dari garis mendatar mata.",
+              "Sudut depresi diukur ke bawah dari garis mendatar mata.",
+              "Untuk menghitung tinggi dari jarak mendatar, gunakan fungsi $\\sin$."
+            ],
+            answers: [true, true, false],
+            explanation: "Tinggi (depan) dan jarak mendatar (samping) menggunakan $\\tan$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA pernyataan yang BENAR jika jarak ke pohon $10$ m dan sudut elevasi $60^\\circ$!",
+            options: ["$\\tan 60^\\circ = \\sqrt{3}$", "Tinggi pohon di atas mata $= 10\\sqrt{3}$ m", "Tinggi total $= 10\\sqrt{3} +$ tinggi mata", "Tinggi pohon di atas mata $= 10$ m"],
+            answers: [0, 1, 2],
+            explanation: "Karena $\\tan 60^\\circ = \\sqrt{3} \\neq 1$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan istilah dengan maknanya!",
+            pairs: [
+              { left: "Sudut Elevasi", right: "Sudut pandang ke atas" },
+              { left: "Sudut Depresi", right: "Sudut pandang ke bawah" },
+              { left: "$\\tan\\theta$", right: "Tinggi / Jarak mendatar" }
+            ],
+            explanation: "Aplikasi trigonometri pada pengukuran tinggi."
+          }
+        ],
+        30: [
+          {
+            type: "pg",
+            stem: "Nilai dari $\\sin 120^\\circ \\cdot \\cos 30^\\circ$ adalah...",
+            options: ["$\\frac{3}{4}$", "$\\frac{1}{2}$", "$\\frac{1}{4}$", "$\\frac{1}{2}\\sqrt{3}$", "$1$"],
+            answer: 0,
+            explanation: "$\\frac{1}{2}\\sqrt{3} \\cdot \\frac{1}{2}\\sqrt{3} = \\frac{3}{4}$."
+          },
+          {
+            type: "pgk",
+            stem: "Pendalaman HOTS Trigonometri: tentukan kebenaran pernyataan berikut!",
+            statements: [
+              "Jika $L=12, a=6, b=8$, maka $\\sin C = \\frac{1}{2}$.",
+              "Untuk sudut lancip, $\\sin C = \\frac{1}{2} \\implies C = 30^\\circ$.",
+              "$\\sin^2 60^\\circ + \\cos^2 60^\\circ = 2$."
+            ],
+            answers: [true, true, false],
+            explanation: "$\\sin^2\\alpha + \\cos^2\\alpha = 1$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA nilai yang sama dengan $\\frac{1}{2}\\sqrt{3}$!",
+            options: ["$\\sin 60^\\circ$", "$\\cos 30^\\circ$", "$\\sin 120^\\circ$", "$\\sin 30^\\circ$"],
+            answers: [0, 1, 2],
+            explanation: "$\\sin 30^\\circ = \\frac{1}{2}$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan topik Bab 3 dengan rumusnya!",
+            pairs: [
+              { left: "Konversi Sudut", right: "$180^\\circ = \\pi\\text{ rad}$" },
+              { left: "Aturan Sinus", right: "$\\frac{a}{\\sin A} = \\frac{b}{\\sin B}$" },
+              { left: "Luas Segitiga", right: "$\\frac{1}{2}ab\\sin C$" }
+            ],
+            explanation: "Rangkuman inti Trigonometri Kelas X."
+          }
+        ],
+
+        // =====================================================================
+        // BAB 4: SPLTV (PERTEMUAN 31 - 40)
+        // =====================================================================
+        31: [
+          {
+            type: "pg",
+            stem: "Jika $x = 2$ dan $y = 1$ memenuhi persamaan $2x + 3y - z = 4$, maka nilai $z$ adalah...",
+            options: ["$3$", "$2$", "$4$", "$1$", "$5$"],
+            answer: 0,
+            explanation: "$2(2) + 3(1) - z = 4 \\Rightarrow 7 - z = 4 \\Rightarrow z = 3$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran konsep dasar SPLTV!",
+            statements: [
+              "SPLTV terdiri atas 3 variabel berpangkat satu.",
+              "Pasangan $(1, 2, 3)$ memenuhi $x + y + z = 6$.",
+              "Persamaan $x^2 + y + z = 5$ adalah persamaan linear."
+            ],
+            answers: [true, true, false],
+            explanation: "Karena terdapat $x^2$, persamaan tersebut bukan linear."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA persamaan yang merupakan persamaan linear tiga variabel!",
+            options: ["$x + y + z = 6$", "$2x - y + 3z = 10$", "$x + 2y - z = 0$", "$xy + z = 4$"],
+            answers: [0, 1, 2],
+            explanation: "Perkalian antar variabel $xy$ bukan bentuk linear."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan persamaan dengan nilai $z$ jika $x=1, y=2$!",
+            pairs: [
+              { left: "$x + y + z = 6$", right: "$z = 3$" },
+              { left: "$2x + y + z = 8$", right: "$z = 4$" },
+              { left: "$x + y - z = 1$", right: "$z = 2$" }
+            ],
+            explanation: "Substitusi $x=1, y=2$."
+          }
+        ],
+        32: [
+          {
+            type: "pg",
+            stem: "Jika $y = 2x$, $z = 3x$, dan $x + y + z = 12$, maka pasangan $(x, y, z)$ adalah...",
+            options: ["$(2, 4, 6)$", "$(1, 2, 3)$", "$(3, 6, 9)$", "$(2, 3, 7)$", "$(4, 4, 4)$"],
+            answer: 0,
+            explanation: "$x + 2x + 3x = 12 \\Rightarrow 6x = 12 \\Rightarrow x = 2, y = 4, z = 6$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran langkah metode substitusi SPLTV!",
+            statements: [
+              "Nyatakan satu variabel dalam dua variabel lainnya.",
+              "Pilih variabel berkoefisien $1$ atau $-1$ agar mudah.",
+              "Substitusi hanya boleh dilakukan pada variabel $x$."
+            ],
+            answers: [true, true, false],
+            explanation: "Substitusi boleh dilakukan pada variabel mana saja."
+          },
+          {
+            type: "mcma",
+            stem: "Jika $x = 2$, $x + y = 5$, dan $x + y + z = 9$, pilih SEMUA nilai yang BENAR!",
+            options: ["$x = 2$", "$y = 3$", "$z = 4$", "$z = 5$"],
+            answers: [0, 1, 2],
+            explanation: "$z = 9 - 5 = 4$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan bentuk substitusi dengan persamaannya!",
+            pairs: [
+              { left: "$x + y + z = 10$", right: "$z = 10 - x - y$" },
+              { left: "$x - y = 3$", right: "$x = y + 3$" },
+              { left: "$2y = 8$", right: "$y = 4$" }
+            ],
+            explanation: "Isolasi satu variabel di ruas kiri."
+          }
+        ],
+        33: [
+          {
+            type: "pg",
+            stem: "Dari persamaan $x + y + z = 10$ dan $x + y = 7$, nilai $z$ diperoleh dengan eliminasi sebesar...",
+            options: ["$3$", "$2$", "$4$", "$5$", "$1$"],
+            answer: 0,
+            explanation: "Kurangkan kedua persamaan: $z = 10 - 7 = 3$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran metode eliminasi SPLTV!",
+            statements: [
+              "Mengeliminasi 1 variabel dari dua pasang persamaan menghasilkan SPLDV.",
+              "Eliminasi $z$ dari $x+y+z=6$ dan $x+y-z=2$ menghasilkan $2x+2y=8$.",
+              "Variabel yang dieliminasi pada pasangan pertama dan kedua harus berbeda."
+            ],
+            answers: [true, true, false],
+            explanation: "Variabel yang dieliminasi pada kedua pasangan harus sama."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA operasi yang dapat menghilangkan variabel $z$ pada $x+y+z=8$ dan $x-y-z=2$!",
+            options: ["Menjumlahkan kedua persamaan", "Mengalikan persamaan 1 dengan 1 lalu menjumlahkan", "Menghasilkan $2x = 10$", "Mengurangkan kedua persamaan"],
+            answers: [0, 1, 2],
+            explanation: "Jika dikurangkan, variabel $z$ justru menjadi $2z$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan hasil eliminasi $z$ yang tepat!",
+            pairs: [
+              { left: "$x+y+z=6$ dan $x+y-z=2$", right: "$x + y = 4$" },
+              { left: "$x+z=5$ dan $z=2$", right: "$x = 3$" },
+              { left: "$y+z=7$ dan $y=4$", right: "$z = 3$" }
+            ],
+            explanation: "Prinsip penjumlahan/pengurangan untuk eliminasi."
+          }
+        ],
+        34: [
+          {
+            type: "pg",
+            stem: "Jumlah tiga bilangan adalah $15$. Bilangan ke-1 ditambah ke-2 sama dengan $9$. Bilangan ke-2 ditambah ke-3 sama dengan $11$. Ketiga bilangan tersebut secara berurutan adalah...",
+            options: ["$4, 5, 6$", "$3, 6, 6$", "$5, 4, 6$", "$2, 7, 6$", "$4, 4, 7$"],
+            answer: 0,
+            explanation: "$z = 15-9 = 6$; $x = 15-11 = 4$; $y = 9-4 = 5$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran metode gabungan (eliminasi & substitusi)!",
+            statements: [
+              "Metode gabungan menggabungkan eliminasi dan substitusi.",
+              "Setelah nilai 2 variabel ditemukan, nilai variabel ke-3 dicari dengan substitusi balik.",
+              "Metode gabungan hanya berlaku jika semua koefisien sama dengan 1."
+            ],
+            answers: [true, true, false],
+            explanation: "Metode gabungan berlaku untuk semua SPLTV umum."
+          },
+          {
+            type: "mcma",
+            stem: "Jika $x + y + z = 9$, $x + y = 5$, dan $x = 2$, pilih SEMUA nilai yang BENAR!",
+            options: ["$x = 2$", "$y = 3$", "$z = 4$", "$x + z = 7$"],
+            answers: [0, 1, 2],
+            explanation: "$x + z = 2 + 4 = 6 \\neq 7$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan urutan langkah metode gabungan!",
+            pairs: [
+              { left: "Langkah 1", right: "Eliminasi 1 variabel jadi SPLDV" },
+              { left: "Langkah 2", right: "Selesaikan SPLDV" },
+              { left: "Langkah 3", right: "Substitusi balik ke persamaan awal" }
+            ],
+            explanation: "Alur sistematis metode gabungan."
+          }
+        ],
+        35: [
+          {
+            type: "pg",
+            stem: "Dengan metode Cramer, jika $D = 2$, $D_x = 6$, $D_y = 4$, dan $D_z = 8$, maka penyelesaian $(x, y, z)$ adalah...",
+            options: ["$(3, 2, 4)$", "$(6, 4, 8)$", "$(2, 3, 4)$", "$(4, 2, 3)$", "$(3, 4, 2)$"],
+            answer: 0,
+            explanation: "$x=6/2=3$, $y=4/2=2$, $z=8/2=4$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran metode determinan (Aturan Sarrus & Cramer)!",
+            statements: [
+              "$x = \\frac{D_x}{D}$, $y = \\frac{D_y}{D}$, $z = \\frac{D_z}{D}$.",
+              "Syarat memiliki solusi tunggal adalah $D \\neq 0$.",
+              "Jika $D = 0$, SPLTV pasti memiliki tepat satu solusi."
+            ],
+            answers: [true, true, false],
+            explanation: "Jika $D = 0$, sistem tidak memiliki solusi tunggal."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA komponen yang dihitung pada Aturan Cramer SPLTV!",
+            options: ["$D$ (Determinan utama)", "$D_x$", "$D_y$", "$D_{xyz}$"],
+            answers: [0, 1, 2],
+            explanation: "Komponen Cramer untuk 3 variabel adalah $D, D_x, D_y, D_z$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan simbol Cramer dengan rumusnya!",
+            pairs: [
+              { left: "$x$", right: "$D_x / D$" },
+              { left: "$y$", right: "$D_y / D$" },
+              { left: "$z$", right: "$D_z / D$" }
+            ],
+            explanation: "Aturan Cramer dengan syarat $D \\neq 0$."
+          }
+        ],
+        36: [
+          {
+            type: "pg",
+            stem: "Dengan permisalan $p = \\frac{1}{x}$ dan $q = \\frac{1}{y}$, jika $p = 2$ dan $p + q = 5$, maka nilai $(x, y)$ adalah...",
+            options: ["$(\\frac{1}{2}, \\frac{1}{3})$", "$(2, 3)$", "$(\\frac{1}{3}, \\frac{1}{2})$", "$(5, 2)$", "$(\\frac{1}{5}, \\frac{1}{2})$"],
+            answer: 0,
+            explanation: "$q = 5 - 2 = 3$, maka $x = 1/p = 1/2$ dan $y = 1/q = 1/3$."
+          },
+          {
+            type: "pgk",
+            stem: "Tentukan kebenaran penyelesaian SPLTV pecahan!",
+            statements: [
+              "Gunakan permisalan $p = \\frac{1}{x}$, $q = \\frac{1}{y}$, $r = \\frac{1}{z}$.",
+              "Jika $\\frac{1}{x} = \\frac{1}{3}$, maka $x = 3$.",
+              "Penyebut $x, y, z$ boleh bernilai $0$."
+            ],
+            answers: [true, true, false],
+            explanation: "Syarat pecahan adalah penyebut tidak boleh $0$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA permisalan standar untuk SPLTV bentuk pecahan!",
+            options: ["$p = 1/x$", "$q = 1/y$", "$r = 1/z$", "$p = x^2$"],
+            answers: [0, 1, 2],
+            explanation: "Gunakan kebalikan variabel untuk melinierkan sistem."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan nilai $p = 1/x$ dengan nilai $x$!",
+            pairs: [
+              { left: "$p = 2$", right: "$x = 1/2$" },
+              { left: "$p = 1/4$", right: "$x = 4$" },
+              { left: "$p = 1$", right: "$x = 1$" }
+            ],
+            explanation: "Balikkan nilai pecahan untuk mendapatkan $x$."
+          }
+        ],
+        37: [
+          {
+            type: "pg",
+            stem: "Diketahui $x + y = 10.000$, $y + z = 12.000$, dan $x + z = 14.000$. Nilai total $x + y + z$ adalah...",
+            options: ["Rp18.000", "Rp36.000", "Rp20.000", "Rp16.000", "Rp24.000"],
+            answer: 0,
+            explanation: "$2(x+y+z) = 36.000 \\Rightarrow x+y+z = \\text{Rp}18.000$."
+          },
+          {
+            type: "pgk",
+            stem: "Harga 1 kitab, 1 pena, dan 1 buku = Rp25.000!",
+            statements: [
+              "Model matematikanya adalah $x + y + z = 25.000$.",
+              "Jika kitab Rp15.000 dan pena Rp4.000, maka harga buku Rp6.000.",
+              "Jika 2 kitab dan 1 pena dibeli, modelnya adalah $x + 2y = \\text{Total}$."
+            ],
+            answers: [true, true, false],
+            explanation: "2 kitab dan 1 pena dimodelkan $2x + y = \\text{Total}$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA langkah benar memodelkan soal harga barang ke SPLTV!",
+            options: ["Definisikan variabel $x, y, z$", "Susun 3 persamaan dari kalimat soal", "Selesaikan dengan eliminasi/substitusi", "Abaikan satuan harga"],
+            answers: [0, 1, 2],
+            explanation: "Satuan harga harus konsisten."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan kalimat transaksi dengan modelnya ($x$=buku, $y$=pena, $z$=penggaris)!",
+            pairs: [
+              { left: "2 buku + 1 pena = 12.000", right: "$2x + y = 12.000$" },
+              { left: "1 pena + 1 penggaris = 7.000", right: "$y + z = 7.000$" },
+              { left: "1 buku + 1 pena + 1 penggaris = 15.000", right: "$x+y+z = 15.000$" }
+            ],
+            explanation: "Penerjemahan kalimat verbal ke persamaan linear."
+          }
+        ],
+        38: [
+          {
+            type: "pg",
+            stem: "Jumlah umur Ali, Budi, dan Citra sekarang adalah 40 tahun. Jumlah umur mereka 3 tahun yang akan datang adalah...",
+            options: ["$49$ tahun", "$43$ tahun", "$46$ tahun", "$52$ tahun", "$48$ tahun"],
+            answer: 0,
+            explanation: "$40 + 3(3) = 49$ tahun."
+          },
+          {
+            type: "pgk",
+            stem: "Jumlah 3 bilangan adalah 24 dan rata-rata bilangan ke-1 dan ke-2 adalah 7!",
+            statements: [
+              "Jumlah bilangan ke-1 dan ke-2 adalah $x + y = 14$.",
+              "Nilai bilangan ke-3 adalah $z = 10$.",
+              "Umur 2 tahun lalu dari $x$ dimodelkan dengan $x + 2$."
+            ],
+            answers: [true, true, false],
+            explanation: "Umur 2 tahun lalu adalah $x - 2$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA pemodelan masalah umur/bilangan yang BENAR!",
+            options: ["Umur $k$ tahun lalu $= x - k$", "Umur $k$ tahun depan $= x + k$", "Bilangan 3 digit $= 100x + 10y + z$", "Rata-rata 2 bilangan $= 2(x + y)$"],
+            answers: [0, 1, 2],
+            explanation: "Rata-rata 2 bilangan adalah $\\frac{x+y}{2}$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan keterangan waktu dengan bentuk aljabarnya!",
+            pairs: [
+              { left: "Sekarang", right: "$x$" },
+              { left: "5 tahun yang lalu", right: "$x - 5$" },
+              { left: "4 tahun yang akan datang", right: "$x + 4$" }
+            ],
+            explanation: "Konvensi pemodelan masalah umur."
+          }
+        ],
+        39: [
+          {
+            type: "pg",
+            stem: "Jika $a + b = 5$, $b + c = 7$, dan $c + a = 8$, maka hasil kali $a \\cdot b \\cdot c$ adalah...",
+            options: ["$30$", "$20$", "$24$", "$35$", "$40$"],
+            answer: 0,
+            explanation: "$a+b+c = 10 \\Rightarrow a=3, b=2, c=5$. Hasil kali $= 3\\times 2\\times 5 = 30$."
+          },
+          {
+            type: "pgk",
+            stem: "Analisis HOTS SPLTV: tentukan kebenaran pernyataan berikut!",
+            statements: [
+              "Tiga variabel membutuhkan 3 persamaan linear independen untuk solusi tunggal.",
+              "Jika $x+y+z=12$ dan $x=y=z$, maka $x=y=z=4$.",
+              "Dua persamaan linear sudah cukup menentukan nilai tunggal $x, y, z$."
+            ],
+            answers: [true, true, false],
+            explanation: "Dua persamaan untuk 3 variabel belum cukup untuk solusi tunggal."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA pernyataan yang BENAR untuk $x + y + z = 12$ dan $x = y = z$!",
+            options: ["$3x = 12$", "$x = 4$", "$y + z = 8$", "$x \\cdot y = 12$"],
+            answers: [0, 1, 2],
+            explanation: "$x \\cdot y = 4 \\times 4 = 16 \\neq 12$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan syarat dengan jenis solusi SPLTV!",
+            pairs: [
+              { left: "3 persamaan independen ($D \\neq 0$)", right: "Solusi tunggal" },
+              { left: "Persamaan saling kontradiksi", right: "Tidak ada solusi" },
+              { left: "Persamaan saling kelipatan", right: "Tak hingga banyak solusi" }
+            ],
+            explanation: "Analisis konsistensi sistem persamaan linear."
+          }
+        ],
+        40: [
+          {
+            type: "pg",
+            stem: "Hasil penjumlahan $U_3$ dari barisan $2, 5, 8, \\dots$ dengan nilai $z$ dari sistem $x+y=5$ dan $x+y+z=12$ adalah...",
+            options: ["$15$", "$13$", "$14$", "$12$", "$16$"],
+            answer: 0,
+            explanation: "$U_3 = 8$ dan $z = 12 - 5 = 7$, sehingga $8 + 7 = 15$."
+          },
+          {
+            type: "pgk",
+            stem: "Review Komprehensif Kelas X (Bab 1–4): tentukan kebenaran pernyataan berikut!",
+            statements: [
+              "$\\log_2 8 + \\sin 30^\\circ = 3,5$.",
+              "$S_\\infty$ ada jika $-1 < r < 1$.",
+              "$\\cos 90^\\circ = 1$."
+            ],
+            answers: [true, true, false],
+            explanation: "$\\cos 90^\\circ = 0$."
+          },
+          {
+            type: "mcma",
+            stem: "Pilih SEMUA pernyataan Matematika Kelas X yang BENAR!",
+            options: ["$2^0 = 1$", "$\\tan 45^\\circ = 1$", "SPLTV diselesaikan dengan eliminasi/substitusi", "$\\log_3 1 = 3$"],
+            answers: [0, 1, 2],
+            explanation: "$\\log_3 1 = 0$."
+          },
+          {
+            type: "matching",
+            stem: "Pasangkan Bab Kelas X dengan topik utamanya!",
+            pairs: [
+              { left: "Bab 1 & Bab 2", right: "Eksponen/Log & Barisan/Deret" },
+              { left: "Bab 3", right: "Trigonometri" },
+              { left: "Bab 4", right: "SPLTV" }
+            ],
+            explanation: "Struktur kurikulum Matematika Kelas X."
+          }
         ]
       };
-
-      function getQuizQuestionsForMeeting(meetingId) {
-        const customKey = `quiz_x_p${meetingId}`;
-        if (cachedEdits[customKey]) {
-          try {
-            const parsed = JSON.parse(cachedEdits[customKey]);
-            if (Array.isArray(parsed) && parsed.length > 0) return parsed;
-          } catch (e) {}
-        }
-        if (EXPLICIT_QUIZZES_X[meetingId]) {
-          return JSON.parse(JSON.stringify(EXPLICIT_QUIZZES_X[meetingId]));
-        }
-
-        const m = MEETINGS_X.find(x => x.id === meetingId) || MEETINGS_X[0];
-        const k = (meetingId % 4) + 2;
-
-        if (m.bab === 1) {
-          return [
-            { type: "pg", stem: `[Pertemuan ${m.id}] Nilai dari $\\log_2 8 + 2^{${k}}$ adalah...`, options: [`$${3 + Math.pow(2, k)}$`, `$${2 + Math.pow(2, k)}$`, `$${3 + 2 * k}$`, `$${4 + Math.pow(2, k)}$`, `$${Math.pow(2, k)}$`], answer: 0, explanation: "$\\log_2 8 = 3$ dan $2^" + k + " = " + Math.pow(2, k) + "$." },
-            { type: "pgk", stem: "Tentukan kebenaran pernyataan Eksponen, Akar & Logaritma berikut!", statements: ["$a^0 = 1$ untuk $a \\neq 0$.", "$\\log_a(bc) = \\log_a b + \\log_a c$.", "$\\sqrt{9 + 16} = 3 + 4$."], answers: [true, true, false], explanation: "$\\sqrt{25} = 5 \\neq 7$." },
-            { type: "mcma", stem: "Pilih SEMUA persamaan eksponen/logaritma yang BENAR!", options: ["$\\log_3 9 = 2$", "$2^3 = 8$", "$\\sqrt{36} = 6$", "$\\log_5 1 = 5$"], answers: [0, 1, 2], explanation: "$\\log_5 1 = 0$." },
-            { type: "matching", stem: "Pasangkan bentuk berikut dengan nilainya!", pairs: [{ left: "$\\log_2 16$", right: "$4$" }, { left: "$\\sqrt{49}$", right: "$7$" }, { left: "$3^2$", right: "$9$" }], explanation: "Konsep dasar Bab 1 Kelas X." }
-          ];
-        }
-
-        if (m.bab === 2) {
-          return [
-            { type: "pg", stem: `[Pertemuan ${m.id}] Diketahui barisan aritmetika dengan $a = 2$ dan $b = ${k}$. Suku ke-5 adalah...`, options: [`$${2 + 4 * k}$`, `$${2 + 5 * k}$`, `$${2 + 3 * k}$`, `$${4 * k}$`, `$${1 + 4 * k}$`], answer: 0, explanation: "$U_5 = a + 4b = 2 + 4(" + k + ") = " + (2 + 4 * k) + "$." },
-            { type: "pgk", stem: "Tentukan kebenaran pernyataan Barisan & Deret berikut!", statements: ["Beda barisan aritmetika adalah $U_n - U_{n-1}$.", "Rasio barisan geometri adalah $U_n / U_{n-1}$.", "Deret geometri tak hingga konvergen jika $r > 1$."], answers: [true, true, false], explanation: "Syarat konvergen adalah $-1 < r < 1$." },
-            { type: "mcma", stem: "Pilih SEMUA barisan yang merupakan Barisan Aritmetika!", options: ["$2, 4, 6, 8$", "$10, 7, 4, 1$", "$5, 5, 5, 5$", "$2, 4, 8, 16$"], answers: [0, 1, 2], explanation: "$2, 4, 8, 16$ adalah barisan geometri ($r=2$)." },
-            { type: "matching", stem: "Pasangkan rumus dengan jenisnya!", pairs: [{ left: "$a + (n-1)b$", right: "Suku ke-n Aritmetika" }, { left: "$a \\cdot r^{n-1}$", right: "Suku ke-n Geometri" }, { left: "$\\frac{a}{1-r}$", right: "Deret Geometri Tak Hingga" }], explanation: "Rumus inti Bab 2 Kelas X." }
-          ];
-        }
-
-        if (m.bab === 3) {
-          return [
-            { type: "pg", stem: `[Pertemuan ${m.id}] Jika $\\sin\\alpha = \\frac{3}{5}$ pada segitiga siku-siku, maka $\\cos\\alpha = \\dots$`, options: ["$\\frac{4}{5}$", "$\\frac{3}{4}$", "$\\frac{5}{4}$", "$\\frac{1}{5}$", "$\\frac{2}{5}$"], answer: 0, explanation: "Sisi samping $= \\sqrt{25-9}=4$, jadi $\\cos\\alpha = 4/5$." },
-            { type: "pgk", stem: "Tentukan kebenaran pernyataan Trigonometri berikut!", statements: ["$180^\\circ = \\pi$ radian.", "$\\sin^2\\alpha + \\cos^2\\alpha = 1$.", "Di Kuadran II nilai cosinus positif."], answers: [true, true, false], explanation: "Di Kuadran II hanya sinus dan kosekan yang positif." },
-            { type: "mcma", stem: "Pilih SEMUA perbandingan trigonometri sudut lancip!", options: ["$\\sin\\alpha = \\text{de/mi}$", "$\\cos\\alpha = \\text{sa/mi}$", "$\\tan\\alpha = \\text{de/sa}$", "$\\tan\\alpha = \\text{mi/de}$"], answers: [0, 1, 2], explanation: "$\\text{mi/de}$ adalah $\\csc\\alpha$." },
-            { type: "matching", stem: "Pasangkan sudut derajat dengan radiannya!", pairs: [{ left: "$90^\\circ$", right: "$\\frac{\\pi}{2}$" }, { left: "$180^\\circ$", right: "$\\pi$" }, { left: "$60^\\circ$", right: "$\\frac{\\pi}{3}$" }], explanation: "Konversi $\\theta \\cdot \\frac{\\pi}{180}$." }
-          ];
-        }
-
-        return [
-          { type: "pg", stem: `[Pertemuan ${m.id}] Diketahui $x = 2$, $x + y = 5$, dan $x + y + z = 10$. Nilai $z$ adalah...`, options: ["$5$", "$3$", "$2$", "$4$", "$6$"], answer: 0, explanation: "$z = 10 - 5 = 5$." },
-          { type: "pgk", stem: "Tentukan kebenaran pernyataan SPLTV berikut!", statements: ["SPLTV memiliki 3 variabel berpangkat satu.", "Metode gabungan menggabungkan eliminasi dan substitusi.", "Jika determinan utama $D = 0$, SPLTV pasti punya solusi tunggal."], answers: [true, true, false], explanation: "Syarat solusi tunggal adalah $D \\neq 0$." },
-          { type: "mcma", stem: "Pilih SEMUA metode penyelesaian SPLTV!", options: ["Eliminasi", "Substitusi", "Determinan (Sarrus/Cramer)", "Akar Kuadrat"], answers: [0, 1, 2], explanation: "Akar kuadrat bukan metode SPLTV." },
-          { type: "matching", stem: "Pasangkan istilah SPLTV dengan maknanya!", pairs: [{ left: "Eliminasi", right: "Menghilangkan salah satu variabel" }, { left: "Substitusi", right: "Mengganti variabel dengan ekspresi" }, { left: "Aturan Cramer", right: "Solusi menggunakan determinan" }], explanation: "Konsep inti Bab 4 SPLTV Kelas X." }
-        ];
-      }
-
       // =========================================================================
       // 4. BANK SOAL TES SUMATIF (10 SOAL STANDAR TKA PER PAKET UJIAN)
       // =========================================================================
