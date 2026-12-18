@@ -2891,7 +2891,8 @@ fetch(scriptUrl, {
         syncExamLockdownUI();
         renderSumatifWorkspace();
         showToast(auto ? `Ujian dikumpulkan otomatis! Skor: ${score}` : `Ujian selesai! Skor ${name}: ${score}/100`, "🎓");
-        
+      }
+
       function toggleSumatifEditMode() {
         state.sumatifEditMode = !state.sumatifEditMode;
         updateEditButtonLabels();
@@ -3269,19 +3270,19 @@ fetch(scriptUrl, {
       const TUGAS_HIST_KEY = "gdrive_history_kelas_x";
 
       function getGdriveConfig() {
-  try {
-    const saved = JSON.parse(localStorage.getItem("...") || "{}");
-    return {
-      folderUrl: saved.folderUrl || "https://drive.google.com/drive/u/1/folders/1_ZcCq2tUSAnsT4pAfEWYAJg6b0h8KQrE",
-      scriptUrl: saved.scriptUrl || "https://script.google.com/macros/s/AKfycbxLRFY2sv-ppUoiFBfgHZTDjqRyW68RXZZKL9PHG3HtSt4uuW1tbr7aFhef16DByOw-/exec"
-    };
-  } catch {
-    return {
-      folderUrl: "https://drive.google.com/drive/u/1/folders/1_ZcCq2tUSAnsT4pAfEWYAJg6b0h8KQrE",
-      scriptUrl: "https://script.google.com/macros/s/AKfycbxLRFY2sv-ppUoiFBfgHZTDjqRyW68RXZZKL9PHG3HtSt4uuW1tbr7aFhef16DByOw-/exec"
-    };
-  }
-}
+        try {
+          const saved = JSON.parse(localStorage.getItem(TUGAS_CFG_KEY) || "{}");
+          return {
+            folderUrl: saved.folderUrl || "https://drive.google.com/drive/u/1/folders/1_ZcCq2tUSAnsT4pAfEWYAJg6b0h8KQrE",
+            scriptUrl: saved.scriptUrl || "https://script.google.com/macros/s/AKfycbxLRFY2sv-ppUoiFBfgHZTDjqRyW68RXZZKL9PHG3HtSt4uuW1tbr7aFhef16DByOw-/exec"
+          };
+        } catch {
+          return {
+            folderUrl: "https://drive.google.com/drive/u/1/folders/1_ZcCq2tUSAnsT4pAfEWYAJg6b0h8KQrE",
+            scriptUrl: "https://script.google.com/macros/s/AKfycbxLRFY2sv-ppUoiFBfgHZTDjqRyW68RXZZKL9PHG3HtSt4uuW1tbr7aFhef16DByOw-/exec"
+          };
+        }
+      }
 
       function getTugasHistory() {
         try {
