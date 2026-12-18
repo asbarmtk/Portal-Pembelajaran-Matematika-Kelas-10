@@ -3366,6 +3366,7 @@ fetch(scriptUrl, {
         const meeting = document.getElementById("tugas-meeting-select").value;
         const notes = document.getElementById("tugas-notes-input").value.trim();
         const fileInput = document.getElementById("tugas-file-input");
+        const submitBtn = document.getElementById("btn-submit-tugas");
 
         if (!name || !fileInput.files || !fileInput.files[0]) {
           showToast("Mohon lengkapi Nama Santri dan pilih File Tugas!", "⚠️");
@@ -3375,11 +3376,15 @@ fetch(scriptUrl, {
         const renamed = `${className}_${name.replace(/\s+/g, "_")}_${meeting.replace(/\s+/g, "_")}_${f.name}`;
         const cfg = getGdriveConfig();
 
-        let statusText = "Tercatat (Buka Folder Drive untuk unggah manual)";
         if (cfg.scriptUrl) {
-          try {
-            const reader = new FileReader();
-            reader.onload = async (e) => {
+          if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = "<span>⏳</span> Mengirim ke Google Drive...";
+          }
+
+          const reader = new FileReader();
+          reader.onload = async (e) => {
+            try {
               const base64 = e.target.result.split(",")[1];
               await fetch(cfg.scriptUrl, {
                 method: "POST",
@@ -3387,18 +3392,33 @@ fetch(scriptUrl, {
                 body: JSON.stringify({ fileName: renamed, mimeType: f.type, data: base64, name, className, meeting, notes })
               });
               const hist = getTugasHistory();
-              hist.push({ date: new Date().toLocaleString("id-ID"), name, className, meeting, fileName: renamed, status: "Terkirim via Apps Script" });
+              hist.push({
+                date: new Date().toLocaleString("id-ID"),
+                name, className, meeting, fileName: renamed,
+                status: "✅ Terkirim ke Google Drive"
+              });
               localStorage.setItem(TUGAS_HIST_KEY, JSON.stringify(hist));
               renderTugasTab();
               showToast("Tugas berhasil dikirim ke Google Drive!", "🚀");
-            };
-            reader.readAsDataURL(f);
-            return;
-          } catch (err) {}
+            } catch (err) {
+              showToast("Gagal mengirim tugas. Periksa koneksi internet Anda.", "⚠️");
+            } finally {
+              if (submitBtn) {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = "<span>🚀</span> Kirim Tugas ke Google Drive";
+              }
+            }
+          };
+          reader.readAsDataURL(f);
+          return;
         }
 
         const hist = getTugasHistory();
-        hist.push({ date: new Date().toLocaleString("id-ID"), name, className, meeting, fileName: renamed, status: statusText });
+        hist.push({
+          date: new Date().toLocaleString("id-ID"),
+          name, className, meeting, fileName: renamed,
+          status: "Tercatat (Buka Folder Drive untuk unggah manual)"
+        });
         localStorage.setItem(TUGAS_HIST_KEY, JSON.stringify(hist));
         renderTugasTab();
         showToast("Tugas tercatat! Klik 'Buka Folder Google Drive' jika Apps Script belum dipasang.", "📁");
