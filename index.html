@@ -3415,7 +3415,11 @@ fetch(scriptUrl, {
       });
 
       window.addEventListener("DOMContentLoaded", async () => {
-        await loadAllPersistentData();
+        try {
+          await loadAllPersistentData();
+        } catch (e) {
+          console.warn("Gagal memuat IndexedDB, lanjut tanpa penyimpanan lokal:", e);
+        }
         renderCurriculumMapChips();
         syncSemesterSelectors();
         syncPerangkatSelectors();
